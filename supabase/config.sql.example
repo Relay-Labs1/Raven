@@ -1,0 +1,10 @@
+-- Run once per Supabase project after the migrations (SQL editor).
+-- Generate VAPID keys with:  npx web-push generate-vapid-keys
+-- Put the public key in VITE_VAPID_PUBLIC_KEY too.
+insert into public.raven_config (key, value) values
+  ('vapid_public_key',  '<VAPID public key>'),
+  ('vapid_private_key', '<VAPID private key>'),
+  ('vapid_subject',     'mailto:you@example.com'),
+  ('functions_url',     'https://<project-ref>.supabase.co/functions/v1'),
+  ('app_url',           'https://<your-raven-domain>')
+on conflict (key) do update set value = excluded.value;
