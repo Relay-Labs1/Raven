@@ -1,7 +1,7 @@
 # Raven
 
 **One task, one link. Stop asking for updates.**
-_a Relay Labs product (formerly Handoff)_
+_Raven - By RelayLabs_
 
 When you give someone a task, you also give them one link: a live status page for that one task. They tap **Got it**, **In progress**, **Blocked** or **Done**, with an optional note or file. You see it live and get a ping only when something changes. If nothing moves before the deadline, Raven sends a gentle reminder.
 
